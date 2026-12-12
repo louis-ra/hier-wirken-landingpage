@@ -699,3 +699,10 @@ body{margin:0;background:var(--surface);overflow-x:clip}
 .bestand__card .hw-btn{align-self:flex-start}
 .bestand__time{display:flex;align-items:center;gap:8px;margin:12px 0 0;font-size:15px;color:var(--schiefer)}
 @media(min-width:768px){.bestand{align-items:stretch}}
+
+/* Header ausgebeult: weißer Kreis hinter dem Logo, Linie folgt der Rundung */
+.hw-header .logo-img{filter:none;z-index:1}
+.hw-header__brand::before{content:"";position:absolute;left:-10px;top:2px;width:116px;height:116px;border-radius:50%;background:#fff;border:1px solid var(--linie);box-sizing:border-box;box-shadow:0 8px 14px -6px rgba(11,45,91,.18);clip-path:inset(96px -24px -24px -24px)}
+@media(min-width:768px){
+  .hw-header__brand::before{left:-12px;top:0;width:164px;height:164px;clip-path:inset(134px -24px -24px -24px)}
+}
