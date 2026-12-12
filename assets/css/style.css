@@ -663,3 +663,4 @@ body{margin:0;background:var(--surface);overflow-x:clip}
 .contact__hours{margin:8px 0 0;font-size:14px;color:var(--muted)}
 .hw-partner .hw-coop{margin-top:var(--space-4)}
 @media(max-width:560px){.contact{flex-direction:column;align-items:flex-start}}
+@media(max-width:767px){.hw-partner__photo.partner-logo{aspect-ratio:auto;padding:32px 48px}.partner-logo img{max-width:240px;margin:0 auto}}

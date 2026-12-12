@@ -31,4 +31,5 @@ Alternativ lässt sich `index.html` auch direkt per Doppelklick öffnen.
 
 - **Beispielinhalte:** Preise, Lieferzeiten, Set-Bezeichnungen, Händlertexte sowie Strompreis- und Ertragswerte im Rechner sind Platzhalter bzw. Beispielinhalte und nicht mit dem Händler abgestimmt.
 - **Logos:** Das Hier-Wirken- bzw. Klimabonus-Logo und das Logo von GR Solartechnik unter `assets/img/` gehören den jeweiligen Unternehmen. Vor jeder Veröffentlichung über das Mockup hinaus ist eine Freigabe von Hier Wirken (und für das Händlerlogo von GR Solartechnik) nötig.
+- **Ansprechpartner-Foto:** `assets/img/ansprechpartner.jpg` ist ein Mockup-Bild. Vor dem Livegang ein von Jonas Götz freigegebenes Foto einsetzen.
 - **Fotos:** Die Fotos stammen von Wikimedia Commons (CC BY / CC BY-SA). Die Bildnachweise stehen im Footer der Seite und müssen erhalten bleiben.
