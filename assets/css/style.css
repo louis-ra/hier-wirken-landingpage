@@ -664,3 +664,13 @@ body{margin:0;background:var(--surface);overflow-x:clip}
 .hw-partner .hw-coop{margin-top:var(--space-4)}
 @media(max-width:560px){.contact{flex-direction:column;align-items:flex-start}}
 @media(max-width:767px){.hw-partner__photo.partner-logo{aspect-ratio:auto;padding:32px 48px}.partner-logo img{max-width:240px;margin:0 auto}}
+/* Header: Leiste ca. 17,5 % flacher, Logo bleibt gleich groß und hängt nach unten über */
+.hw-header{height:99px;padding-top:0;padding-bottom:0;overflow:visible;position:relative}
+.top.hw-header{position:sticky}
+.hw-header__brand{position:relative;align-self:stretch;align-items:center;padding-left:108px}
+.hw-header .logo-img{position:absolute;left:0;top:12px;width:96px;height:96px;filter:drop-shadow(0 4px 10px rgba(11,45,91,.12))}
+@media(min-width:768px){
+  .hw-header{height:135px}
+  .hw-header__brand{padding-left:160px}
+  .hw-header .logo-img{top:12px;width:140px;height:140px}
+}
