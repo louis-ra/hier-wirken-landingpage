@@ -14,7 +14,7 @@
 <div class="hw page">
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="hw-header top">
-  <a class="hw-header__brand" href="#top" aria-label="Hier Wirken, zum Seitenanfang"><img class="logo-img" src="assets/img/hier-wirken.svg" alt="Hier Wirken" width="64" height="64"><span class="hw-header__region">Region <span data-v="region">Chiemgau</span></span></a>
+  <a class="hw-header__brand" href="#top" aria-label="Hier Wirken, zum Seitenanfang"><img class="logo-img" src="assets/img/hier-wirken.svg" alt="Hier Wirken" width="96" height="96"><span class="hw-header__region"><span class="region-kicker">Region</span><span class="region-name" data-v="region">Chiemgau</span></span></a>
   <a class="hw-btn hw-btn--primary hw-btn--sm" href="#angebot">Balkonkraftwerk sichern</a>
 </header>
 
@@ -23,7 +23,7 @@
   <div class="hw-hero__media"><img src="assets/img/balkonkraftwerk.jpg" alt="Mehrfamilienhaus mit Balkonkraftwerken an den Balkongeländern"></div>
   <div class="hw-hero__inner">
     <div class="hw-badge" role="img" aria-label="100 Chiemgauer Klimabonus" data-aria-badge><span class="hw-badge__amount" data-v="betrag">100</span><span class="hw-badge__unit" data-v="waehrung">Chiemgauer</span><span class="hw-badge__note">Klimabonus</span></div>
-    <h1 class="hw-hero__title">Dein Balkon. Dein Bonus. Deine Region.</h1>
+    <h1 class="hw-hero__title"><span class="ht-line">Dein Balkon.</span> <span class="ht-line">Dein <mark class="ht-bonus">Bonus.</mark></span> <span class="ht-line">Deine <span class="ht-region">Region.</span></span></h1>
     <p class="hw-hero__sub"><span data-v="betrag">100</span> <span data-v="waehrung">Chiemgauer</span> Klimabonus für dein Balkonkraftwerk, geliefert von <span data-v="haendler">GR Solartechnik</span> aus <span data-v="haendler_ort">Riedering</span>.</p>
     <div class="hw-hero__actions"><a class="hw-btn hw-btn--inverse" href="#rechner">Jetzt ausrechnen</a><a class="hw-link" href="#bestand" data-event="klick-antrag">Schon eins? Bonus beantragen</a></div>
   </div>
@@ -128,7 +128,7 @@
   <div class="hw-section__inner">
     <h2 class="hw-h2" id="h-partner">Dein Partner vor Ort</h2>
     <div class="hw-partner">
-      <div class="hw-partner__photo"><img src="assets/img/riedering-mariae-himmelfahrt.jpg" alt="Pfarrkirche Mariä Himmelfahrt in Riedering" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="hw-partner__photo"><img src="assets/img/partner-handwerker.jpg" alt="Solarteur bei der Montage auf einem Dach (Beispielfoto)" style="width:100%;height:100%;object-fit:cover;object-position:35% 50%"></div>
       <div>
         <p class="hw-partner__kicker">Solarfachbetrieb aus <span data-v="haendler_ort">Riedering</span>, Landkreis Rosenheim</p>
         <h3 class="hw-partner__name" data-v="haendler">GR Solartechnik</h3>
@@ -141,18 +141,45 @@
 </section>
 
 <section class="hw-section spend" aria-labelledby="h-spend">
-  <div class="hw-section__inner spend__in">
-    <div>
+  <div class="hw-section__inner">
+    <div class="spend__in">
+      <div>
+        <p class="spend__kicker">Dein Bonus wirkt zweimal</p>
+        <h2 class="hw-h2" id="h-spend">Wo du deine <span data-v="waehrung">Chiemgauer</span> ausgibst</h2>
+        <p class="hw-p">Der Chiemgauer ist seit 2003 das Regionalgeld im <span data-v="region">Chiemgau</span>, 1 Chiemgauer = 1 €. Dein Klimabonus ist Teil davon. Deshalb nimmt jede Chiemgauer-Annahmestelle auch deinen Bonus an: Bäckerei, Hofladen, Buchhandlung, Handwerk.</p>
+        <div class="spend__links">
+          <a class="hw-btn hw-btn--primary" href="https://www.hier-wirken.de/chiemgau/klimabonus-privat/klimabonus-ausgeben" target="_blank" rel="noopener">Annahmestellen finden</a>
+          <a class="hw-link" href="https://www.chiemgauer.info" target="_blank" rel="noopener">Mehr zum Chiemgauer</a>
+        </div>
+      </div>
       <img class="spend-img" src="assets/img/rosenheim-max-josefs-platz.jpg" alt="Markttag auf dem Max-Josefs-Platz in Rosenheim">
-      <h2 class="hw-h2" id="h-spend">Wo du deine <span data-v="waehrung">Chiemgauer</span> ausgibst</h2>
-      <p class="hw-p">Bei <span data-v="annahmestellen">rund 350</span> Annahmestellen im <span data-v="region">Chiemgau</span>: Bäckerei, Hofladen, Buchhandlung. So wirkt dein Bonus ein zweites Mal, in der Region.</p>
-      <a class="hw-link" href="https://www.chiemgauer.info" target="_blank" rel="noopener">Annahmestellen finden</a>
     </div>
-    <ul class="payout" aria-label="Auszahlungswege">
-      <li><strong>Bar</strong><span>als Chiemgauer-Scheine</span></li>
-      <li><strong>Regio-Card</strong><span>zum Bezahlen mit Karte</span></li>
-      <li><strong>Chiemgauer-App</strong><span>auf dem Smartphone</span></li>
+
+    <ul class="spend__stats" aria-label="Der Chiemgauer in Zahlen">
+      <li><strong class="hw-num">ca. 350</strong><span>Unternehmen in der Region nehmen Chiemgauer an</span></li>
+      <li><strong class="hw-num">289</strong><span>gemeinnützige Vereine werden mit dem Chiemgauer gefördert</span></li>
+      <li><strong class="hw-num">ca. 970.000 €</strong><span>sind über die 3-%-Förderung schon an Vereine geflossen</span></li>
     </ul>
+
+    <div class="spend__grid">
+      <div class="spend__card">
+        <h3 class="hw-h3">So wirkt dein Bonus in der Region</h3>
+        <ol class="spend__flow">
+          <li><strong>Ausgeben</strong><span>Du bezahlst mit deinen Chiemgauern bei Geschäften vor Ort.</span></li>
+          <li><strong>Weitergeben</strong><span>Das Geld bleibt in der Region und läuft dort weiter, statt abzufließen.</span></li>
+          <li><strong>Fördern</strong><span>Tauscht ein Geschäft Chiemgauer in Euro zurück, gehen 3 % an einen Verein aus der Region.</span></li>
+        </ol>
+      </div>
+      <div class="spend__card">
+        <h3 class="hw-h3">So bekommst du deinen Bonus</h3>
+        <ul class="payout" aria-label="Auszahlungswege">
+          <li><strong>Bar</strong><span>als Chiemgauer-Scheine</span></li>
+          <li><strong>Regio-Card</strong><span>zum Bezahlen mit Karte</span></li>
+          <li><strong>Chiemgauer-App</strong><span>digital auf dem Smartphone</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="spend__source">Zahlen: Chiemgauer e.V., <a href="https://www.chiemgauer.info" target="_blank" rel="noopener">chiemgauer.info</a> (Stand 2024). Annahme des Klimabonus: <a href="https://www.hier-wirken.de/chiemgau/klimabonus-privat/klimabonus-ausgeben" target="_blank" rel="noopener">hier-wirken.de</a>.</p>
   </div>
 </section>
 
@@ -178,7 +205,7 @@
     <p class="hw-footer__note">Solange das Budget reicht. Alle Zahlen sind ca.-Werte.</p>
   </div>
   <div class="hw-footer__inner credits">
-    <p>Mockup mit Beispielinhalten (Preise, Lieferzeiten, Texte), Stand 12.12.2026. Fotos: Wikimedia Commons · „Balkonkraftwerk“ von Rudy23, CC BY-SA 4.0 · „Sogenanntes Balkonkraftwerk … Tauberbischofsheim 01“ von Triplec85, CC BY-SA 4.0 · „Balkonkraftwerk2“ von Nikolai Twin, CC BY 4.0 · „Balkone mit Solar Balkonkraftwerk“ von Rudy23, CC BY-SA 4.0 · „Mariae Himmelfahrt Riedering-7“ von Rufus46, CC BY-SA 3.0 · „Max-Josefs-Platz Rosenheim 01“ von H.Helmlechner, CC BY-SA 4.0.</p>
+    <p>Mockup mit Beispielinhalten (Preise, Lieferzeiten, Texte), Stand 12.12.2026. Fotos: Wikimedia Commons · „Balkonkraftwerk“ von Rudy23, CC BY-SA 4.0 · „Sogenanntes Balkonkraftwerk … Tauberbischofsheim 01“ von Triplec85, CC BY-SA 4.0 · „Balkonkraftwerk2“ von Nikolai Twin, CC BY 4.0 · „Balkone mit Solar Balkonkraftwerk“ von Rudy23, CC BY-SA 4.0 · „Solar installation technician on rooftop“ von CoCreatr, CC BY-SA 2.0 · „Max-Josefs-Platz Rosenheim 01“ von H.Helmlechner, CC BY-SA 4.0.</p>
   </div>
 </footer>
 <div class="hw-sticky"><a class="hw-btn hw-btn--primary hw-btn--block" href="#angebot">Balkonkraftwerk sichern</a></div>

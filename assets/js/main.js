@@ -109,11 +109,11 @@ rechne(false);
 
 /* Produktkarten */
 $('#products').innerHTML = SETS.map((s, i) => `<article class="hw-product">
-  <div class="hw-product__media"><img src="${s.img}" alt="Beispielfoto Balkonkraftwerk ${s.wp} Wp am Balkon" style="width:100%;height:100%;object-fit:cover;display:block"></div>
-  <div class="hw-product__body">${s.wp >= REGION.bonusWpVoll ? '<span class="hw-product__tag">Voller Bonus</span>' : ''}
+  <div class="hw-product__media"><img src="${s.img}" alt="Beispielfoto Balkonkraftwerk ${s.wp} Wp am Balkon"></div>
+  <div class="hw-product__body">${s.wp >= REGION.bonusWpVoll ? '<span class="hw-product__tag">Voller Bonus</span>' : '<span class="hw-product__tag hw-product__tag--soft">Bonus anteilig</span>'}
   <h3 class="hw-product__title">${esc(s.name)}</h3>
   <p class="hw-product__price hw-num">${eur(s.preis)}<small>inkl. Lieferung, 0 % MwSt.</small></p>
-  <ul class="hw-product__list"><li><span>Leistung</span><span>${s.wp} Wp</span></li><li><span>Lieferzeit</span><span>${esc(s.lieferzeit)}</span></li><li><span>Enthalten</span><span>${esc(s.umfang)}</span></li><li><span>Bonus</span><span>${bonusFuer(s.wp)} ${esc(REGION.waehrung)}</span></li></ul>
+  <ul class="hw-product__list"><li><span>Leistung</span><span>${s.wp} Wp</span></li><li><span>Lieferzeit</span><span>${esc(s.lieferzeit)}</span></li><li><span>Enthalten</span><span>${esc(s.umfang)}</span></li><li class="hw-product__bonus"><span>Bonus</span><span>${bonusFuer(s.wp)} ${esc(REGION.waehrung)}</span></li></ul>
   <a class="hw-btn hw-btn--primary hw-btn--block" href="${esc(haendlerUrl(s.id))}" target="_blank" rel="noopener" data-event="klick-haendler" data-set="${s.id}">Bei ${esc(REGION.haendler)} bestellen</a>
   </div></article>`).join('');
 
