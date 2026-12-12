@@ -8,8 +8,13 @@ Die Seite ist reines HTML, CSS und JavaScript ohne Build-Schritt:
 index.html          Inhalt der Seite
 assets/css/style.css Styles (Designsystem-Tokens und Komponenten)
 assets/js/main.js    Rechner, Set-Auswahl und Region-Variablen
-assets/img/          Logo und Fotos (lokal, kein Hotlinking)
+assets/img/          Logos und Fotos (lokal, kein Hotlinking)
+assets/fonts/        Barlow und Barlow Condensed (selbst gehostet, SIL OFL 1.1)
 ```
+
+## Gestaltung
+
+Die Seite folgt dem Designsystem „Hier Wirken auf Social Media“ (Version 1, Dezember 2026): Hier-Blau, Tiefblau, Seeblau, Sonnen-Lime und Himmel, Headlines in Barlow Condensed (Versalien), Text in Barlow, 24-px-Ecken, Pillen-Buttons und ein um −2° gedrehter Lime-Streifen als Akzent. Die Regeln stehen als Kommentar am Ende von `assets/css/style.css`.
 
 ## Lokal starten
 
