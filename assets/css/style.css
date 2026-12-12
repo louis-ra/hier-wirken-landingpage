@@ -706,3 +706,6 @@ body{margin:0;background:var(--surface);overflow-x:clip}
 @media(min-width:768px){
   .hw-header__brand::before{left:-12px;top:0;width:164px;height:164px;clip-path:inset(134px -24px -24px -24px)}
 }
+
+/* Hauptfoto Familie: Ausschnitt etwas nach links, damit die Familie im Bild bleibt */
+.hero2__media img{object-position:18% 50%}
