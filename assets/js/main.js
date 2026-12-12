@@ -39,7 +39,7 @@ const track = (name, detail = {}) => document.dispatchEvent(new CustomEvent('hw:
 
 /* Region in die Texte schreiben */
 document.querySelectorAll('[data-v]').forEach(el => { el.textContent = REGION[el.dataset.v]; });
-document.querySelectorAll('[data-aria-badge]').forEach(el => el.setAttribute('aria-label', `${REGION.betrag} ${REGION.waehrung} Klimabonus`));
+document.querySelectorAll('[data-aria-badge]').forEach(el => el.setAttribute('aria-label', `Bis zu ${REGION.betrag} ${REGION.waehrung} Klimabonus`));
 
 /* UTM der Seite an Händler-Links durchreichen */
 const utm = new URLSearchParams();

@@ -8,13 +8,13 @@
 <meta name="claude:search" content="Entwurf einer Kampagnen-Landingpage für einen Klimabonus auf Balkonkraftwerke im Chiemgau. Besucher rechnen im Amortisationsrechner aus, wann sich ein Set lohnt, ohne und mit Bonus, und klicken weiter zum lokalen Händler oder zum Bonus-Antrag. Blaues Duoton-Hero, runder Limetten-Bonus-Stempel, Pill-Buttons, mobile first.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=3">
 </head>
 <body>
 <div class="hw page">
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="hw-header top">
-  <a class="hw-header__brand" href="#top" aria-label="Hier Wirken, zum Seitenanfang"><img class="logo-img" src="assets/img/hier-wirken.svg" alt="Hier Wirken" width="96" height="96"><span class="hw-header__region"><span class="region-kicker">Region</span><span class="region-name" data-v="region">Chiemgau</span></span></a>
+  <a class="hw-header__brand" href="#top" aria-label="Hier Wirken, zum Seitenanfang"><img class="logo-img" src="assets/img/hier-wirken.svg" alt="Hier Wirken" width="140" height="140"><span class="hw-header__region"><span class="region-kicker">Region</span><span class="region-name" data-v="region">Chiemgau</span></span></a>
   <a class="hw-btn hw-btn--primary hw-btn--sm" href="#angebot">Balkonkraftwerk sichern</a>
 </header>
 
@@ -22,8 +22,8 @@
 <section class="hw-hero" id="top">
   <div class="hw-hero__media"><img src="assets/img/balkonkraftwerk.jpg" alt="Mehrfamilienhaus mit Balkonkraftwerken an den Balkongeländern"></div>
   <div class="hw-hero__inner">
-    <div class="hw-badge" role="img" aria-label="100 Chiemgauer Klimabonus" data-aria-badge><span class="hw-badge__amount" data-v="betrag">100</span><span class="hw-badge__unit" data-v="waehrung">Chiemgauer</span><span class="hw-badge__note">Klimabonus</span></div>
-    <h1 class="hw-hero__title"><span class="ht-line">Dein Balkon.</span> <span class="ht-line">Dein <mark class="ht-bonus">Bonus.</mark></span> <span class="ht-line">Deine <span class="ht-region">Region.</span></span></h1>
+    <div class="hw-badge hw-badge--hero" role="img" aria-label="Bis zu 100 Chiemgauer Klimabonus" data-aria-badge><span class="hw-badge__pre">bis zu</span><span class="hw-badge__amount" data-v="betrag">100</span><span class="hw-badge__unit" data-v="waehrung">Chiemgauer</span><span class="hw-badge__note">Klimabonus</span></div>
+    <h1 class="hw-hero__title"><span class="ht-line">Dein Balkon.</span> <span class="ht-line"><mark class="ht-bonus">Dein Bonus.</mark></span> <span class="ht-line"><span class="ht-region">Deine Region.</span></span></h1>
     <p class="hw-hero__sub"><span data-v="betrag">100</span> <span data-v="waehrung">Chiemgauer</span> Klimabonus für dein Balkonkraftwerk, geliefert von <span data-v="haendler">GR Solartechnik</span> aus <span data-v="haendler_ort">Riedering</span>.</p>
     <div class="hw-hero__actions"><a class="hw-btn hw-btn--inverse" href="#rechner">Jetzt ausrechnen</a><a class="hw-link" href="#bestand" data-event="klick-antrag">Schon eins? Bonus beantragen</a></div>
   </div>
@@ -128,7 +128,7 @@
   <div class="hw-section__inner">
     <h2 class="hw-h2" id="h-partner">Dein Partner vor Ort</h2>
     <div class="hw-partner">
-      <div class="hw-partner__photo"><img src="assets/img/partner-handwerker.jpg" alt="Solarteur bei der Montage auf einem Dach (Beispielfoto)" style="width:100%;height:100%;object-fit:cover;object-position:35% 50%"></div>
+      <div class="hw-partner__photo partner-logo"><img src="assets/img/gr-solartechnik-logo-weiss.svg" alt="Logo GR Solartechnik"></div>
       <div>
         <p class="hw-partner__kicker">Solarfachbetrieb aus <span data-v="haendler_ort">Riedering</span>, Landkreis Rosenheim</p>
         <h3 class="hw-partner__name" data-v="haendler">GR Solartechnik</h3>
@@ -173,9 +173,9 @@
       <div class="spend__card">
         <h3 class="hw-h3">So bekommst du deinen Bonus</h3>
         <ul class="payout" aria-label="Auszahlungswege">
-          <li><strong>Bar</strong><span>als Chiemgauer-Scheine</span></li>
-          <li><strong>Regio-Card</strong><span>zum Bezahlen mit Karte</span></li>
-          <li><strong>Chiemgauer-App</strong><span>digital auf dem Smartphone</span></li>
+          <li><span class="payout__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 10v4M18 10v4"/></svg></span><strong>Bar</strong><span>als Chiemgauer-Scheine</span></li>
+          <li><span class="payout__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></span><strong>Regio-Card</strong><span>zum Bezahlen mit Karte</span></li>
+          <li><span class="payout__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></span><strong>Chiemgauer-App</strong><span>digital auf dem Smartphone</span></li>
         </ul>
       </div>
     </div>
@@ -205,12 +205,12 @@
     <p class="hw-footer__note">Solange das Budget reicht. Alle Zahlen sind ca.-Werte.</p>
   </div>
   <div class="hw-footer__inner credits">
-    <p>Mockup mit Beispielinhalten (Preise, Lieferzeiten, Texte), Stand 12.12.2026. Fotos: Wikimedia Commons · „Balkonkraftwerk“ von Rudy23, CC BY-SA 4.0 · „Sogenanntes Balkonkraftwerk … Tauberbischofsheim 01“ von Triplec85, CC BY-SA 4.0 · „Balkonkraftwerk2“ von Nikolai Twin, CC BY 4.0 · „Balkone mit Solar Balkonkraftwerk“ von Rudy23, CC BY-SA 4.0 · „Solar installation technician on rooftop“ von CoCreatr, CC BY-SA 2.0 · „Max-Josefs-Platz Rosenheim 01“ von H.Helmlechner, CC BY-SA 4.0.</p>
+    <p>Mockup mit Beispielinhalten (Preise, Lieferzeiten, Texte), Stand 12.12.2026. Logos: Hier Wirken / Klimabonus e.V. und GR Solartechnik (Freigabe ausstehend). Fotos: Wikimedia Commons · „Balkonkraftwerk“ von Rudy23, CC BY-SA 4.0 · „Sogenanntes Balkonkraftwerk … Tauberbischofsheim 01“ von Triplec85, CC BY-SA 4.0 · „Balkonkraftwerk2“ von Nikolai Twin, CC BY 4.0 · „Balkone mit Solar Balkonkraftwerk“ von Rudy23, CC BY-SA 4.0 · „Max-Josefs-Platz Rosenheim 01“ von H.Helmlechner, CC BY-SA 4.0.</p>
   </div>
 </footer>
 <div class="hw-sticky"><a class="hw-btn hw-btn--primary hw-btn--block" href="#angebot">Balkonkraftwerk sichern</a></div>
 </div>
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=3"></script>
 </body>
 </html>
