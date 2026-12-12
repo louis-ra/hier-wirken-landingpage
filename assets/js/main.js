@@ -39,6 +39,11 @@ const track = (name, detail = {}) => document.dispatchEvent(new CustomEvent('hw:
 
 /* Region in die Texte schreiben */
 document.querySelectorAll('[data-v]').forEach(el => { el.textContent = REGION[el.dataset.v]; });
+document.querySelectorAll('.scale__row').forEach(row => {
+  const wp = +row.dataset.wp, b = bonusFuer(wp);
+  row.querySelector('.scale__bar').style.width = (b / REGION.betrag * 100) + '%';
+  row.querySelector('b').textContent = b + ' ' + REGION.waehrung;
+});
 document.querySelectorAll('[data-aria-badge]').forEach(el => el.setAttribute('aria-label', `Bis zu ${REGION.betrag} ${REGION.waehrung} Klimabonus`));
 
 /* UTM der Seite an Händler-Links durchreichen */

@@ -674,3 +674,28 @@ body{margin:0;background:var(--surface);overflow-x:clip}
   .hw-header__brand{padding-left:160px}
   .hw-header .logo-img{top:12px;width:140px;height:140px}
 }
+
+/* Bestandsanlagen: Icons, Bonus-Skala, Illustration */
+.cond,.need{list-style:none;margin:0 0 var(--space-6);padding:0;display:grid;gap:14px}
+.cond li,.need li{display:flex;gap:16px;align-items:center;margin:0}
+.cond li>span:last-child,.need li>span:last-child{display:flex;flex-direction:column;font-size:15px;line-height:1.4;color:var(--text)}
+.cond strong,.need strong{font-size:17px;color:var(--tiefblau)}
+.cond__icon,.need__icon{flex:0 0 52px;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;color:var(--tiefblau)}
+.cond__icon{background:var(--himmel)}
+.need__icon{background:#fff}
+.cond__icon svg,.need__icon svg{width:26px;height:26px}
+.scale{margin:0;background:var(--tiefblau);border-radius:var(--radius-card);padding:24px 28px;color:#fff}
+.scale__title{font:800 24px/1 var(--font-display);text-transform:uppercase;letter-spacing:.02em;margin-bottom:16px}
+.scale__row{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:center;margin-top:10px}
+.scale__wp{font:700 16px/1 var(--font-sans);color:#fff;opacity:.85}
+.scale__track{background:rgba(255,255,255,.12);border-radius:999px;height:38px;overflow:hidden}
+.scale__bar{display:flex;align-items:center;justify-content:flex-end;height:100%;background:var(--hier-blau);border-radius:999px;padding:0 14px;min-width:max-content;transition:width .6s ease}
+.scale__bar b{font:800 18px/1 var(--font-display);text-transform:uppercase;white-space:nowrap;color:#fff}
+.scale__row--full .scale__bar{background:var(--lime)}
+.scale__row--full .scale__bar b{color:var(--tiefblau)}
+.bestand__card{display:flex;flex-direction:column;padding:28px 32px 32px}
+.bestand__art{background:#fff;border-radius:18px;padding:18px 18px 0;margin-bottom:24px;overflow:hidden}
+.bestand__art svg{display:block;height:auto}
+.bestand__card .hw-btn{align-self:flex-start}
+.bestand__time{display:flex;align-items:center;gap:8px;margin:12px 0 0;font-size:15px;color:var(--schiefer)}
+@media(min-width:768px){.bestand{align-items:stretch}}

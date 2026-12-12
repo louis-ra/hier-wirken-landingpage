@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Balkonkraftwerk-Bonus Chiemgau</title>
 <meta name="claude:search" content="Entwurf einer Kampagnen-Landingpage für einen Klimabonus auf Balkonkraftwerke im Chiemgau. Besucher rechnen im Amortisationsrechner aus, wann sich ein Set lohnt, ohne und mit Bonus, und klicken weiter zum lokalen Händler oder zum Bonus-Antrag. Blaues Duoton-Hero, runder Limetten-Bonus-Stempel, Pill-Buttons, mobile first.">
-<link rel="stylesheet" href="assets/css/style.css?v=7">
+<link rel="stylesheet" href="assets/css/style.css?v=8">
 </head>
 <body>
 <div class="hw page">
@@ -119,24 +119,49 @@
   <div class="hw-section__inner bestand">
     <div>
       <p class="kicker">Bestandsanlagen</p>
-    <h2 class="hw-h2" id="h-bestand">Schon ein Balkonkraftwerk?</h2>
+      <h2 class="hw-h2" id="h-bestand">Schon ein Balkonkraftwerk?</h2>
       <p class="hw-p">Hol dir deine <span data-v="betrag">100</span> <span data-v="waehrung">Chiemgauer</span>. Das geht auch nachträglich.</p>
       <h3 class="hw-h3">Bedingungen</h3>
-      <ul class="list">
-        <li>Installiert ab dem 01.01.2025</li>
-        <li>800 Wp = <span data-v="betrag">100</span> <span data-v="waehrung">Chiemgauer</span>, kleinere Anlagen anteilig</li>
-        <li>Solange das Budget reicht</li>
+      <ul class="cond">
+        <li><span class="cond__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15l2.5 2.5L16 13"/></svg></span><span><strong>Installiert ab dem 01.01.2025</strong>auch Anlagen, die schon laufen</span></li>
+        <li><span class="cond__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18L7 6h10l3 12z"/><path d="M5.5 12h13M12 6v12M9.5 6L8.5 18M14.5 6l1 12"/></svg></span><span><strong>800 Wp = <span data-v="betrag">100</span> <span data-v="waehrung">Chiemgauer</span></strong>kleinere Anlagen bekommen anteilig</span></li>
+        <li><span class="cond__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h12M6 22h12M7 2v4l5 6-5 6v4M17 2v4l-5 6 5 6v4"/></svg></span><span><strong>Solange das Budget reicht</strong>also lieber bald beantragen</span></li>
       </ul>
+      <figure class="scale" aria-label="Bonus je nach Leistung der Anlage">
+        <figcaption class="scale__title">So viel Bonus gibt’s</figcaption>
+        <div class="scale__row" data-wp="400"><span class="scale__wp">400 Wp</span><span class="scale__track"><span class="scale__bar"><b></b></span></span></div>
+        <div class="scale__row" data-wp="600"><span class="scale__wp">600 Wp</span><span class="scale__track"><span class="scale__bar"><b></b></span></span></div>
+        <div class="scale__row scale__row--full" data-wp="800"><span class="scale__wp">800 Wp</span><span class="scale__track"><span class="scale__bar"><b></b></span></span></div>
+      </figure>
     </div>
-    <div class="hw-tile">
+    <div class="hw-tile bestand__card">
+      <div class="bestand__art" aria-hidden="true">
+        <svg viewBox="0 0 400 190" width="100%" height="auto" role="img">
+          <circle cx="330" cy="46" r="26" fill="#C8D92B"/>
+          <g stroke="#C8D92B" stroke-width="5" stroke-linecap="round"><path d="M330 4v8M366 46h8M330 86v8M294 46h-8M358 18l6-6M358 74l6 6M302 18l-6-6"/></g>
+          <rect x="0" y="150" width="400" height="40" fill="#0B2D5B" opacity=".08"/>
+          <g transform="rotate(-8 150 105)">
+            <rect x="70" y="58" width="170" height="96" rx="8" fill="#0B2D5B"/>
+            <g stroke="#11AAE3" stroke-width="3"><path d="M70 90h170M70 122h170M112 58v96M155 58v96M198 58v96"/></g>
+            <rect x="70" y="58" width="170" height="96" rx="8" fill="none" stroke="#0071A8" stroke-width="4"/>
+          </g>
+          <g stroke="#0B2D5B" stroke-width="6" stroke-linecap="round"><path d="M30 120h290M30 186h290"/><path d="M50 120v66M90 120v66M130 120v66M170 120v66M210 120v66M250 120v66M290 120v66" stroke-width="4" opacity=".55"/></g>
+          <g transform="translate(318 132)">
+            <circle r="40" fill="#C8D92B" stroke="#0B2D5B" stroke-width="5"/>
+            <circle r="30" fill="none" stroke="#0B2D5B" stroke-width="2" stroke-dasharray="3 5"/>
+            <text y="11" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="34" fill="#0B2D5B">100</text>
+          </g>
+          <g fill="#11AAE3"><path d="M262 92l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M372 104l3 6 6 3-6 3-3 6-3-6-6-3 6-3z"/></g>
+        </svg>
+      </div>
       <h3 class="hw-h3">Das brauchst du</h3>
-      <ul class="list check">
-        <li>Rechnung</li>
-        <li>Foto der Anlage</li>
-        <li>Bestätigung aus dem Marktstammdatenregister</li>
+      <ul class="need">
+        <li><span class="need__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6M9 15h4"/></svg></span><span><strong>Rechnung</strong>vom Kauf der Anlage</span></li>
+        <li><span class="need__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13" r="4"/></svg></span><span><strong>Foto der Anlage</strong>einfach mit dem Handy</span></li>
+        <li><span class="need__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6v20h12V6z"/><path d="M14 2v4h4M9 14l2 2 4-4"/></svg></span><span><strong>Marktstammdatenregister</strong>Bestätigung deiner Anmeldung</span></li>
       </ul>
-      <a class="hw-btn hw-btn--primary" href="https://www.hier-wirken.de/chiemgau/klimabonus-privat/belohnungsaktionen" target="_blank" rel="noopener" data-event="klick-antrag">Bonus beantragen</a>
-      <p class="hw-muted small">Dauert ca. 5 Minuten.</p>
+      <a class="hw-btn hw-btn--primary hw-btn--lg" href="https://www.hier-wirken.de/chiemgau/klimabonus-privat/belohnungsaktionen" target="_blank" rel="noopener" data-event="klick-antrag">Bonus beantragen</a>
+      <p class="bestand__time"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Dauert ca. 5 Minuten.</p>
     </div>
   </div>
 </section>
@@ -241,6 +266,6 @@
 <div class="hw-sticky"><a class="hw-btn hw-btn--primary hw-btn--block" href="#angebot">Balkonkraftwerk sichern</a></div>
 </div>
 
-<script src="assets/js/main.js?v=7"></script>
+<script src="assets/js/main.js?v=8"></script>
 </body>
 </html>
