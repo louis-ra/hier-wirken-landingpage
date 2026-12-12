@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Balkonkraftwerk-Bonus Chiemgau</title>
 <meta name="claude:search" content="Entwurf einer Kampagnen-Landingpage für einen Klimabonus auf Balkonkraftwerke im Chiemgau. Besucher rechnen im Amortisationsrechner aus, wann sich ein Set lohnt, ohne und mit Bonus, und klicken weiter zum lokalen Händler oder zum Bonus-Antrag. Blaues Duoton-Hero, runder Limetten-Bonus-Stempel, Pill-Buttons, mobile first.">
-<link rel="stylesheet" href="assets/css/style.css?v=4">
+<link rel="stylesheet" href="assets/css/style.css?v=5">
 </head>
 <body>
 <div class="hw page">
@@ -63,6 +63,15 @@
           <p class="hw-result__kicker">Mit <span id="o-bonus">100</span> <span data-v="waehrung">Chiemgauer</span> Bonus</p>
           <p class="hw-result__big hw-num">In ca. <mark id="o-years">2,2</mark> Jahren abbezahlt</p>
           <p class="hw-muted span" id="o-span"></p>
+          <div class="bonus-calc" aria-label="So rechnet sich dein Bonus">
+            <p class="bonus-calc__kicker">Dein Klimabonus, automatisch eingerechnet</p>
+            <dl class="bonus-calc__rows">
+              <div><dt>Setpreis</dt><dd class="hw-num" id="c-price">449 €</dd></div>
+              <div class="bonus-calc__minus"><dt>Klimabonus von Hier Wirken</dt><dd class="hw-num" id="c-bonus">− 100 Chiemgauer</dd></div>
+              <div class="bonus-calc__sum"><dt>Dein Preis nach Bonus</dt><dd class="hw-num" id="c-net">349 €</dd></div>
+            </dl>
+            <p class="bonus-calc__note"><strong id="c-faster">ca. 0,6 Jahre</strong> schneller abbezahlt als ohne Bonus. 1 Chiemgauer = 1 €.</p>
+          </div>
           <div class="hw-bars" id="o-bars" role="img" aria-label="">
             <div class="hw-bar hw-bar--without"><span class="hw-bar__label">ohne Bonus</span><div class="hw-bar__track"><div class="hw-bar__fill hw-num" id="b-without"></div></div></div>
             <div class="hw-bar hw-bar--with"><span class="hw-bar__label">mit Bonus</span><div class="hw-bar__track"><div class="hw-bar__fill hw-num" id="b-with"></div></div></div>
@@ -142,7 +151,18 @@
         <p class="hw-partner__kicker">Solarfachbetrieb aus <span data-v="haendler_ort">Riedering</span>, Landkreis Rosenheim</p>
         <h3 class="hw-partner__name" data-v="haendler">GR Solartechnik</h3>
         <p class="hw-p">Liefert dein Set nach Hause, erklärt dir die Montage am Telefon und kommt bei Bedarf vorbei. Kurze Wege, ein fester Ansprechpartner aus dem Landkreis.</p>
-        <p class="hw-partner__person">Dein Ansprechpartner: Jonas Götz</p>
+        <div class="contact">
+          <div class="contact__photo hw-ph" role="img" aria-label="Foto von Jonas Götz folgt">Foto folgt</div>
+          <div class="contact__body">
+            <p class="contact__label">Dein Ansprechpartner</p>
+            <p class="contact__name">Jonas Götz</p>
+            <ul class="contact__links">
+              <li><a href="tel:+4915164444402"><span class="contact__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>+49 1516 4444402</a></li>
+              <li><a href="mailto:info@gr-solar.de"><span class="contact__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span>info@gr-solar.de</a></li>
+            </ul>
+            <p class="contact__hours">Mo. bis Fr., 9 bis 17 Uhr</p>
+          </div>
+        </div>
         <span class="hw-coop">in Kooperation mit <strong class="coop-name">GR Solartechnik</strong></span>
       </div>
     </div>
@@ -221,6 +241,6 @@
 <div class="hw-sticky"><a class="hw-btn hw-btn--primary hw-btn--block" href="#angebot">Balkonkraftwerk sichern</a></div>
 </div>
 
-<script src="assets/js/main.js?v=4"></script>
+<script src="assets/js/main.js?v=5"></script>
 </body>
 </html>

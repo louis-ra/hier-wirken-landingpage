@@ -89,6 +89,10 @@ function rechne(user) {
   $('#o-save20').textContent = 'ca. ' + eur(ersparnis * JAHRE);
   $('#o-yield').textContent = 'ca. ' + Math.round(ertrag).toLocaleString('de-DE') + ' kWh';
   $('#o-price').textContent = eur(set.preis);
+  $('#c-price').textContent = eur(set.preis);
+  $('#c-bonus').textContent = '− ' + bonus + ' ' + REGION.waehrung;
+  $('#c-net').textContent = eur(set.preis - bonus);
+  $('#c-faster').textContent = 'ca. ' + nf(ohne - mit) + ' Jahre';
   $('#o-cta').href = haendlerUrl(set.id); $('#o-cta').dataset.set = set.id;
   $('#o-assume').innerHTML = [
     ['Spezifischer Ertrag (Süd, Geländer)', Y_BASIS + ' kWh/kWp'],
