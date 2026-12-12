@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balkonkraftwerk-Bonus Chiemgau</title>
+<meta name="claude:search" content="Entwurf einer Kampagnen-Landingpage für einen Klimabonus auf Balkonkraftwerke im Chiemgau. Besucher rechnen im Amortisationsrechner aus, wann sich ein Set lohnt, ohne und mit Bonus, und klicken weiter zum lokalen Händler oder zum Bonus-Antrag. Blaues Duoton-Hero, runder Limetten-Bonus-Stempel, Pill-Buttons, mobile first.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="hw page">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="hw-header top">
+  <a class="hw-header__brand" href="#top" aria-label="Hier Wirken, zum Seitenanfang"><img class="logo-img" src="assets/img/hier-wirken.svg" alt="Hier Wirken" width="64" height="64"><span class="hw-header__region">Region <span data-v="region">Chiemgau</span></span></a>
+  <a class="hw-btn hw-btn--primary hw-btn--sm" href="#angebot">Balkonkraftwerk sichern</a>
+</header>
+
+<main id="main">
+<section class="hw-hero" id="top">
+  <div class="hw-hero__media"><img src="assets/img/balkonkraftwerk.jpg" alt="Mehrfamilienhaus mit Balkonkraftwerken an den Balkongeländern"></div>
+  <div class="hw-hero__inner">
+    <div class="hw-badge" role="img" aria-label="100 Chiemgauer Klimabonus" data-aria-badge><span class="hw-badge__amount" data-v="betrag">100</span><span class="hw-badge__unit" data-v="waehrung">Chiemgauer</span><span class="hw-badge__note">Klimabonus</span></div>
+    <h1 class="hw-hero__title">Dein Balkon. Dein Bonus. Deine Region.</h1>
+    <p class="hw-hero__sub"><span data-v="betrag">100</span> <span data-v="waehrung">Chiemgauer</span> Klimabonus für dein Balkonkraftwerk, geliefert von <span data-v="haendler">GR Solartechnik</span> aus <span data-v="haendler_ort">Riedering</span>.</p>
+    <div class="hw-hero__actions"><a class="hw-btn hw-btn--inverse" href="#rechner">Jetzt ausrechnen</a><a class="hw-link" href="#bestand" data-event="klick-antrag">Schon eins? Bonus beantragen</a></div>
+  </div>
+</section>
+
+<section class="hw-section" aria-labelledby="h-wirkt">
+  <div class="hw-section__inner">
+    <h2 class="hw-h2" id="h-wirkt">Doppelt wirksam</h2>
+    <div class="hw-tiles">
+      <div class="hw-tile"><div class="hw-tile__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div><h3 class="hw-tile__title">Strom vom Balkon spart Geld</h3><p class="hw-tile__text">Was du selbst erzeugst und verbrauchst, musst du nicht kaufen.</p></div>
+      <div class="hw-tile hw-tile--accent"><div class="hw-tile__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 12h6M12 8v8"/></svg></div><h3 class="hw-tile__title"><span data-v="betrag">100</span> <span data-v="waehrung">Chiemgauer</span> obendrauf</h3><p class="hw-tile__text">Dein Klimabonus von Hier Wirken, ausgezahlt in <span data-v="waehrung">Chiemgauer</span>.</p></div>
+      <div class="hw-tile"><div class="hw-tile__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5M3 9v11h18V9M3 9h18M9 20v-6h6v6"/></svg></div><h3 class="hw-tile__title">Der Bonus bleibt in der Region</h3><p class="hw-tile__text">Du gibst ihn in Geschäften im <span data-v="region">Chiemgau</span> aus.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="hw-section hw-section--tint" id="rechner" aria-labelledby="h-rechner">
+  <div class="hw-section__inner">
+    <h2 class="hw-h2" id="h-rechner">Rechne selbst nach.</h2>
+    <p class="hw-p intro">Sechs Angaben, ein Ergebnis: nach wie vielen Jahren sich dein Balkonkraftwerk bezahlt macht, ohne und mit Bonus.</p>
+    <div class="calc">
+      <form class="calc__in" id="calc" novalidate>
+        <fieldset class="hw-field"><legend class="hw-field__label">Set</legend><div class="hw-chips" id="f-set"></div></fieldset>
+        <fieldset class="hw-field"><legend class="hw-field__label">Ausrichtung</legend><div class="hw-chips" id="f-dir"></div></fieldset>
+        <fieldset class="hw-field"><legend class="hw-field__label">Montage</legend><div class="hw-seg" id="f-mount"></div></fieldset>
+        <div class="hw-field"><label class="hw-field__label" for="f-shade">Verschattung</label><input class="hw-range" id="f-shade" type="range" min="0" max="2" step="1" value="0" aria-valuetext="keine"><div class="hw-range__ticks" aria-hidden="true"><span>keine</span><span>etwas</span><span>viel</span></div></div>
+        <fieldset class="hw-field"><legend class="hw-field__label">Haushaltsgröße</legend><div class="hw-chips" id="f-hh"></div></fieldset>
+        <div class="hw-field"><label class="hw-field__label" for="f-price">Strompreis</label><div class="hw-input" id="w-price"><input id="f-price" inputmode="decimal" autocomplete="off" aria-describedby="h-price"><span class="hw-input__unit">ct/kWh</span></div><p class="hw-field__hint" id="h-price">Trag deinen Tarif ein.</p></div>
+      </form>
+      <div class="calc__out" aria-live="polite">
+        <div class="hw-result">
+          <p class="hw-result__kicker">Mit <span id="o-bonus">100</span> <span data-v="waehrung">Chiemgauer</span> Bonus</p>
+          <p class="hw-result__big hw-num">In ca. <mark id="o-years">2,2</mark> Jahren abbezahlt</p>
+          <p class="hw-muted span" id="o-span"></p>
+          <div class="hw-bars" id="o-bars" role="img" aria-label="">
+            <div class="hw-bar hw-bar--without"><span class="hw-bar__label">ohne Bonus</span><div class="hw-bar__track"><div class="hw-bar__fill hw-num" id="b-without"></div></div></div>
+            <div class="hw-bar hw-bar--with"><span class="hw-bar__label">mit Bonus</span><div class="hw-bar__track"><div class="hw-bar__fill hw-num" id="b-with"></div></div></div>
+          </div>
+          <dl class="hw-result__meta">
+            <div><dt>Ersparnis pro Jahr</dt><dd class="hw-num" id="o-save"></dd></div>
+            <div><dt>Ersparnis über 20 Jahre</dt><dd class="hw-num" id="o-save20"></dd></div>
+            <div><dt>Ertrag pro Jahr</dt><dd class="hw-num" id="o-yield"></dd></div>
+            <div><dt>Setpreis</dt><dd class="hw-num" id="o-price"></dd></div>
+          </dl>
+          <a class="hw-btn hw-btn--primary hw-btn--block" id="o-cta" href="#" data-event="klick-haendler" data-haendler-link target="_blank" rel="noopener"><span>Dieses Set bei <span data-v="haendler">GR Solartechnik</span> bestellen</span></a>
+          <details class="hw-disclosure calc__how">
+            <summary>So rechnen wir</summary>
+            <div class="hw-disclosure__body">
+              <p>Jahresertrag = Leistung ÷ 1000 × spezifischer Ertrag × (1 − Verschattung). Ersparnis = Ertrag × Eigenverbrauch × Strompreis. Amortisation = (Setpreis − Bonus) ÷ Ersparnis. Die Spanne rechnet mit 15 % weniger und 15 % mehr Ertrag.</p>
+              <table><tbody id="o-assume"></tbody></table>
+              <p class="hw-muted">Ertragswerte und Eigenverbrauch sind Beispielwerte. Kein Ergebnis ist eine Garantie. Der Rechner läuft nur in deinem Browser und speichert nichts.</p>
+              <p>Genauer rechnen: <a class="hw-link" href="https://solar.htw-berlin.de/rechner/stecker-solar-simulator/" target="_blank" rel="noopener">Stecker-Solar-Simulator der HTW Berlin</a></p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hw-section" id="angebot" aria-labelledby="h-angebot">
+  <div class="hw-section__inner">
+    <h2 class="hw-h2" id="h-angebot">Das Angebot von <span data-v="haendler">GR Solartechnik</span></h2>
+    <div class="products" id="products"></div>
+    <p class="hw-muted note">Alle Sets mit Wechselrichter bis 800 W, Lieferung im Landkreis Rosenheim und Traunstein.</p>
+  </div>
+</section>
+
+<section class="hw-section hw-section--tint" aria-labelledby="h-steps">
+  <div class="hw-section__inner">
+    <h2 class="hw-h2" id="h-steps">So einfach geht's</h2>
+    <ol class="hw-steps" id="steps"></ol>
+  </div>
+</section>
+
+<section class="hw-section" id="bestand" aria-labelledby="h-bestand">
+  <div class="hw-section__inner bestand">
+    <div>
+      <h2 class="hw-h2" id="h-bestand">Schon ein Balkonkraftwerk?</h2>
+      <p class="hw-p">Hol dir deine <span data-v="betrag">100</span> <span data-v="waehrung">Chiemgauer</span>. Das geht auch nachträglich.</p>
+      <h3 class="hw-h3">Bedingungen</h3>
+      <ul class="list">
+        <li>Installiert ab dem 01.01.2025</li>
+        <li>800 Wp = <span data-v="betrag">100</span> <span data-v="waehrung">Chiemgauer</span>, kleinere Anlagen anteilig</li>
+        <li>Solange das Budget reicht</li>
+      </ul>
+    </div>
+    <div class="hw-tile">
+      <h3 class="hw-h3">Das brauchst du</h3>
+      <ul class="list check">
+        <li>Rechnung</li>
+        <li>Foto der Anlage</li>
+        <li>Bestätigung aus dem Marktstammdatenregister</li>
+      </ul>
+      <a class="hw-btn hw-btn--primary" href="https://www.hier-wirken.de/chiemgau/klimabonus-privat/belohnungsaktionen" target="_blank" rel="noopener" data-event="klick-antrag">Bonus beantragen</a>
+      <p class="hw-muted small">Dauert ca. 5 Minuten.</p>
+    </div>
+  </div>
+</section>
+
+<section class="hw-section hw-section--tint" aria-labelledby="h-partner">
+  <div class="hw-section__inner">
+    <h2 class="hw-h2" id="h-partner">Dein Partner vor Ort</h2>
+    <div class="hw-partner">
+      <div class="hw-partner__photo"><img src="assets/img/riedering-mariae-himmelfahrt.jpg" alt="Pfarrkirche Mariä Himmelfahrt in Riedering" style="width:100%;height:100%;object-fit:cover"></div>
+      <div>
+        <p class="hw-partner__kicker">Solarfachbetrieb aus <span data-v="haendler_ort">Riedering</span>, Landkreis Rosenheim</p>
+        <h3 class="hw-partner__name" data-v="haendler">GR Solartechnik</h3>
+        <p class="hw-p">Liefert dein Set nach Hause, erklärt dir die Montage am Telefon und kommt bei Bedarf vorbei. Kurze Wege, ein fester Ansprechpartner aus dem Landkreis.</p>
+        <p class="hw-partner__person">Dein Ansprechpartner: Jonas Götz</p>
+        <span class="hw-coop">in Kooperation mit <strong class="coop-name">GR Solartechnik</strong></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hw-section spend" aria-labelledby="h-spend">
+  <div class="hw-section__inner spend__in">
+    <div>
+      <img class="spend-img" src="assets/img/rosenheim-max-josefs-platz.jpg" alt="Markttag auf dem Max-Josefs-Platz in Rosenheim">
+      <h2 class="hw-h2" id="h-spend">Wo du deine <span data-v="waehrung">Chiemgauer</span> ausgibst</h2>
+      <p class="hw-p">Bei <span data-v="annahmestellen">rund 350</span> Annahmestellen im <span data-v="region">Chiemgau</span>: Bäckerei, Hofladen, Buchhandlung. So wirkt dein Bonus ein zweites Mal, in der Region.</p>
+      <a class="hw-link" href="https://www.chiemgauer.info" target="_blank" rel="noopener">Annahmestellen finden</a>
+    </div>
+    <ul class="payout" aria-label="Auszahlungswege">
+      <li><strong>Bar</strong><span>als Chiemgauer-Scheine</span></li>
+      <li><strong>Regio-Card</strong><span>zum Bezahlen mit Karte</span></li>
+      <li><strong>Chiemgauer-App</strong><span>auf dem Smartphone</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="hw-section hw-section--tint" aria-labelledby="h-faq">
+  <div class="hw-section__inner narrow">
+    <h2 class="hw-h2" id="h-faq">Häufige Fragen</h2>
+    <div class="hw-faq" id="faq"></div>
+  </div>
+</section>
+</main>
+
+<footer class="hw-footer hw-on-strong">
+  <div class="hw-footer__inner">
+    <div class="foot-brand"><img class="logo-img" src="assets/img/klimabonus-neg.svg" alt="Hier Wirken" width="72" height="72"><span>Hier Wirken · Klimabonus e.V.</span></div>
+    <ul class="hw-footer__links">
+      <li><a href="https://www.hier-wirken.de/" target="_blank" rel="noopener">hier-wirken.de</a></li>
+      <li><a href="#">Impressum</a></li>
+      <li><a href="#">Datenschutz</a></li>
+      <li><a href="#">AGB der Belohnungsaktion</a></li>
+      <li><a href="#">Instagram @hierwirken</a></li>
+      <li><a href="#">Newsletter</a></li>
+    </ul>
+    <p class="hw-footer__note">Solange das Budget reicht. Alle Zahlen sind ca.-Werte.</p>
+  </div>
+  <div class="hw-footer__inner credits">
+    <p>Mockup mit Beispielinhalten (Preise, Lieferzeiten, Texte), Stand 12.12.2026. Fotos: Wikimedia Commons · „Balkonkraftwerk“ von Rudy23, CC BY-SA 4.0 · „Sogenanntes Balkonkraftwerk … Tauberbischofsheim 01“ von Triplec85, CC BY-SA 4.0 · „Balkonkraftwerk2“ von Nikolai Twin, CC BY 4.0 · „Balkone mit Solar Balkonkraftwerk“ von Rudy23, CC BY-SA 4.0 · „Mariae Himmelfahrt Riedering-7“ von Rufus46, CC BY-SA 3.0 · „Max-Josefs-Platz Rosenheim 01“ von H.Helmlechner, CC BY-SA 4.0.</p>
+  </div>
+</footer>
+<div class="hw-sticky"><a class="hw-btn hw-btn--primary hw-btn--block" href="#angebot">Balkonkraftwerk sichern</a></div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
